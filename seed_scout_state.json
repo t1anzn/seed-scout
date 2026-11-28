@@ -807,6 +807,14 @@
    "link": "https://www.eu-startups.com/2026/11/ark-capture-solutions-raises-over-e5-4-million-to-scale-all-electric-co2-capture-from-industrial-flue-gases/",
    "source": "EU-Startups",
    "amount": "€5.4million"
+  },
+  "lakshya smartguard systems": {
+   "company": "Lakshya SmartGuard Systems",
+   "announced": "2026-11-27",
+   "headline": "Lakshya SmartGuard Systems Raises ₹2.5 Crore in Seed Funding",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEVSbmI2UktjUlpadmw2X2tMek1VM0FEWnVVQWhfcW5CdGFNWWY1VHJqRF9xWXVFQnhoVXYxcFZlT0lkd0kxWVdPdWd6UVhXQ0RXSWNtcWJjVVo2RmItR1JZUFhkYlFwcFVpaHFvTDhoSkNldTJpVE1wUWdNNXpmVHNZUkJhODdyWktHbGs3T2NsZ3NRTzBsb3N6NWhlTmM?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": ""
   }
  },
  "seen": {
@@ -846,11 +854,13 @@
   "efinancialcareers|juniorgolangengineergenerativeaiplatformsciti": "2026-11-24",
   "bpukretailcareers|datascientist": "2026-11-25",
   "capgemini|datascientist": "2026-11-26",
-  "prosus|juniordataaiengineerfinance": "2026-11-28"
+  "prosus|juniordataaiengineerfinance": "2026-11-28",
+  "algo1|graduatemachinelearningengineer": "2026-11-28"
  },
  "notified": [
   "433|jraiengineer",
   "aecom|appliedaiengineer",
+  "algo1|graduatemachinelearningengineer",
   "bpukretailcareers|datascientist",
   "capgemini|datascientist",
   "efinancialcareers|agenticaiengineerassistantvicepresidentciti",
