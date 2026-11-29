@@ -815,6 +815,14 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEVSbmI2UktjUlpadmw2X2tMek1VM0FEWnVVQWhfcW5CdGFNWWY1VHJqRF9xWXVFQnhoVXYxcFZlT0lkd0kxWVdPdWd6UVhXQ0RXSWNtcWJjVVo2RmItR1JZUFhkYlFwcFVpaHFvTDhoSkNldTJpVE1wUWdNNXpmVHNZUkJhODdyWktHbGs3T2NsZ3NRTzBsb3N6NWhlTmM?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": ""
+  },
+  "whereable.ai": {
+   "company": "whereable.ai",
+   "announced": "2026-11-24",
+   "headline": "whereable.ai Raises US$2.26 Million in Pre-Series A Funding to Advance World Model-Based Autonomous Driving",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRk5zZ1d6S2dDUTRwcXN0U0F5bmNEN2RFTWxYLWI4Uk56UElVR3dtWWQxQ3d1eFBEeHBnRldyZ1RUMW84N01LMkZ2bVNFN05fN1FacGRpdy1mYTNicklRcTVvcmFfYXp0TnhGcXRqWk5TQlBrdE5aT19zdUVJUnhCMmpHbmlnN3h5X1FRb1BYUFR1c1lwM0VMeHVDMk9GVGRpRndmZjRwMXltbzF1RVFGa2g3Smg1T09DWF9IaWtxMGZNbVgxWXlORW9VT01ia1hYeHRyc1JFUzltTGFLUkxmMFBBQ2R1OUNuS0UtNWFxOXh0eEE?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "US$2.26Million"
   }
  },
  "seen": {
@@ -899,7 +907,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1795852194.4142249,
+   "at": 1795937326.949874,
    "rows": []
   }
  }
