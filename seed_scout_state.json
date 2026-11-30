@@ -839,6 +839,14 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUldfa0ZtVDVKVWdid1owOERRWE93VGZjbHl0M0R3YV9iMWNlSWpodXkzMjliUXhTS3F0QzlOdXpNbzNnWlZZclBWVTlYeEtMWFlHYjBsT1JURDM4VlZURHQzcUtYejNqU2k1amNGOWJSd3BxR1U5RTBjZE9VYWJKdDJkVlpweXlGd19JWW1oLXRBaHl0NnFycg?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": "£21M"
+  },
+  "blackletter": {
+   "company": "Blackletter",
+   "announced": "2026-11-27",
+   "headline": "Ex-Cohere founders' AI law firm Blackletter raises $6M seed",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlSQ2p6VnlPd3hLNDVRWkd4QzAzcmJXc0NFUWtNU1pKUDlxQjdSai1zSkxjcXEwa3NCUGxFN2YydlI4TW05RFBUb1l4UjVXenVmRWQzN3NRaGlpRkl1akl1RVo3ck0yZnpJQml5V2dJZ0FHQTNFYWUyTGRYNF9qRVJ4Vi1QSG5wRjlDTlNiRDVfLVZJSlE?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$6M"
   }
  },
  "seen": {
@@ -923,7 +931,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1795937326.949874,
+   "at": 1796026950.3223176,
    "rows": []
   }
  }
