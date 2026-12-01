@@ -855,6 +855,14 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTlSUHNiU081M3N6UXcwcDd0SllXRWtOSGsxUE92NEN0cDlCUGp3alBGVUx0ejhXVW9YRTdxRnZSc2RxbWpuMWItVzhhRlliT2UyTTI0c0ZXT3NpUm1qMmlfUmNyTHlIRUw1Z3RlVDR5cEZ1MnV0NmFRZTRYMjFmanEtUEZrY3BacFNLUEdn?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": "$5.5M"
+  },
+  "future sequence": {
+   "company": "Future Sequence",
+   "announced": "2026-11-30",
+   "headline": "Future Sequence raises seed round for AI interactive games",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcU5ydEV3UG1ZRW44S2NDSE1jdVA2dWJTTy1DR245SFM1c1ZsQURaajVOVXhMOVFZMHR2WGNqZVhGUVZiTlJHdXl0ZWRqMl9LekllQTRidGg3eWNvWnNIUTFXc3hyZ3MzSnd2eGZfM05xckJlc3VhMWlTNnZNbUpBWVhrV3Z4NnlJRW8zUkNQSkpGdlFvN2ZJ?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": ""
   }
  },
  "seen": {
@@ -896,13 +904,16 @@
   "capgemini|datascientist": "2026-11-26",
   "prosus|juniordataaiengineerfinance": "2026-11-28",
   "algo1|graduatemachinelearningengineer": "2026-11-28",
-  "rewire|juniordatascientist": "2026-11-30"
+  "rewire|juniordatascientist": "2026-11-30",
+  "mendix|enterpriseaiengineeremeaintelligencecenterx": "2026-12-01",
+  "capgemini|aiengineer": "2026-12-01"
  },
  "notified": [
   "433|jraiengineer",
   "aecom|appliedaiengineer",
   "algo1|graduatemachinelearningengineer",
   "bpukretailcareers|datascientist",
+  "capgemini|aiengineer",
   "capgemini|datascientist",
   "efinancialcareers|agenticaiengineerassistantvicepresidentciti",
   "efinancialcareers|aiengineerplatformcrisil",
@@ -933,6 +944,7 @@
   "itolrecruit|junioraideveloper",
   "itolrecruit|traineeaiengineer",
   "marshallwolfe|datascientist",
+  "mendix|enterpriseaiengineeremeaintelligencecenterx",
   "prosus|juniordataaiengineerfinance",
   "rewire|juniordatascientist",
   "thgingenuity|graduatejuniordatascientist",
@@ -941,7 +953,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1796026950.3223176,
+   "at": 1796141287.745418,
    "rows": []
   }
  }
