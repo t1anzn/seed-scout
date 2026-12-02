@@ -863,6 +863,54 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcU5ydEV3UG1ZRW44S2NDSE1jdVA2dWJTTy1DR245SFM1c1ZsQURaajVOVXhMOVFZMHR2WGNqZVhGUVZiTlJHdXl0ZWRqMl9LekllQTRidGg3eWNvWnNIUTFXc3hyZ3MzSnd2eGZfM05xckJlc3VhMWlTNnZNbUpBWVhrV3Z4NnlJRW8zUkNQSkpGdlFvN2ZJ?oc=5",
    "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
    "amount": ""
+  },
+  "joule ventures": {
+   "company": "Joule Ventures",
+   "announced": "2026-12-02",
+   "headline": "BioCatch’s first investor Joule Ventures closes $65M Fund V for Israeli enterprise founders",
+   "link": "https://techfundingnews.com/biocatchs-first-investor-joule-ventures-closes-65m-fund-v-for-israeli-enterprise-founders/",
+   "source": "Tech Funding News",
+   "amount": "$65M"
+  },
+  "zero industries": {
+   "company": "Zero Industries",
+   "announced": "2026-12-02",
+   "headline": "Zero Industries raises €3.2M seed led by Expeditions to keep military drones flying without GPS",
+   "link": "https://techfundingnews.com/zero-industries-raises-e3-2m-seed-led-by-expeditions-to-keep-military-drones-flying-without-gps/",
+   "source": "Tech Funding News",
+   "amount": "€3.2M"
+  },
+  "balkan roots": {
+   "company": "Balkan Roots",
+   "announced": "2026-11-27",
+   "headline": "Nextesy, Swiss AI Startup with Balkan Roots, Raises €9M Seed Led by Swisscom Ventures",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjFmSDBka0x5Zm1KYzJWd0hCb3BRVHhJR01CZk83b1I4TWNOVlBQS3VjWWVKdkJpTDEwWTJQd0pEcU0wZm9ZdWVPenpLcE1IVlZoSXFDTnhyVU1nNWdaalVOazFhQ1VnNjhZbEZkWi0wbjIydzdwZm5tMUlDLVJmZDF0ME03ZTltb3Rpdlc0X25fM0NCRHM1cFFBVmRXQXFCWmxQVHlZUngwdkhobWlBZHhBVXpEQQ?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "€9M"
+  },
+  "sunrise robotics": {
+   "company": "Sunrise Robotics",
+   "announced": "2026-12-01",
+   "headline": "Slovenia's Sunrise Robotics raises $40 mln in Series A funding",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdzdXT3FOVGkzYk1OeVQyVWwzLXRDeXlVZjUtdUJRaElRaHF1ZHIzZERnQndZRXVQbWRRaXpOUzZFUkZramRCcnFjOEVSYmt1SG1vMjFMNU1kMDgxMXNvMWlsb29EYW9vdW9qS2xiREdrT3VteHRkS0FfcEdiblhORjNKYXcyazZGUDVLbTFMQmhoN1dKbjBnNA?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$40"
+  },
+  "neuralgarage": {
+   "company": "NeuralGarage",
+   "announced": "2026-12-01",
+   "headline": "NeuralGarage Raises $3 Mn In Series A Funding Led By Navam Capital, Exfinity Ventures",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTmFvdjJxblFIazl5M2loc1hIMmQwRHpITU5mZmlsdFlBS3FQUi15djJRemlZUXYwWXlLSFNzSEpfZ2xJTUU2a3dWMklwckthNDhRS2htWlFrNERlN1d1NTN5eWhlODBJTlpzbTktTDFnNnF6N1ZqRUhqakVVdWhJYVV3RnhDV2xUUTVoUmVObVU0ZFNwRmMwc3JEOTU3aDMyOW9hdWtxUllOY1NpWEJfakxLMEVpblR4NzhnUVpRXzR3Zi1HVnJ5R00tSXFjbzlUdHlLeXFxQQ?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$3Mn"
+  },
+  "mawj": {
+   "company": "Mawj",
+   "announced": "2026-11-26",
+   "headline": "Mawj raises Series A for AI customer service in Saudi and Gulf dialects",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnh2di1rYVYzTnB6TVI5ZjBhMXdIQ250RWNzNC1hQUNFRjdNQVBaU3BtSDVtTFhPVTNZYmRvdFVGOEw4R3h2T2dnZHh1TnhpWXRjYWVmVlkwanNlbklyZmZZRU1wYjdLdG5rVm1IdlZFMUFRRDJVY295RXQtNEpGQ1REM2VNeHFCNy1Hdi1scHNELVZFMHhIRXpOMzhiaVVoNjVLRndWZnY?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": ""
   }
  },
  "seen": {
@@ -906,7 +954,8 @@
   "algo1|graduatemachinelearningengineer": "2026-11-28",
   "rewire|juniordatascientist": "2026-11-30",
   "mendix|enterpriseaiengineeremeaintelligencecenterx": "2026-12-01",
-  "capgemini|aiengineer": "2026-12-01"
+  "capgemini|aiengineer": "2026-12-01",
+  "wsp|aiengineerti": "2026-12-02"
  },
  "notified": [
   "433|jraiengineer",
@@ -949,11 +998,12 @@
   "rewire|juniordatascientist",
   "thgingenuity|graduatejuniordatascientist",
   "wehrtyou|researchengineer",
-  "wheely|associatedatascientistoperationsresearch"
+  "wheely|associatedatascientistoperationsresearch",
+  "wsp|aiengineerti"
  ],
  "cache": {
   "yc": {
-   "at": 1796141287.745418,
+   "at": 1796224408.173158,
    "rows": []
   }
  }
