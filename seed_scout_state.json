@@ -911,6 +911,102 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnh2di1rYVYzTnB6TVI5ZjBhMXdIQ250RWNzNC1hQUNFRjdNQVBaU3BtSDVtTFhPVTNZYmRvdFVGOEw4R3h2T2dnZHh1TnhpWXRjYWVmVlkwanNlbklyZmZZRU1wYjdLdG5rVm1IdlZFMUFRRDJVY295RXQtNEpGQ1REM2VNeHFCNy1Hdi1scHNELVZFMHhIRXpOMzhiaVVoNjVLRndWZnY?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": ""
+  },
+  "discovery loop": {
+   "company": "Discovery Loop",
+   "announced": "2026-12-02",
+   "headline": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+   "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "source": "TechCrunch Startups",
+   "amount": "$1"
+  },
+  "assuric": {
+   "company": "Assuric",
+   "announced": "2026-12-03",
+   "headline": "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare",
+   "link": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/",
+   "source": "EU-Startups",
+   "amount": "€2.29million"
+  },
+  "askel healthcare": {
+   "company": "Askel Healthcare",
+   "announced": "2026-12-03",
+   "headline": "Finnish MedTech Askel Healthcare raises €10 million to advance biodegradable knee cartilage repair implant",
+   "link": "https://www.eu-startups.com/2026/12/female-led-finnish-medtech-askel-healthcare-raises-e10-million-to-advance-biodegradable-knee-cartilage-repair-implant/",
+   "source": "EU-Startups",
+   "amount": "€10million"
+  },
+  "suprema": {
+   "company": "Suprema",
+   "announced": "2026-12-03",
+   "headline": "Suprema raises €25 million to scale superconducting tape production for fusion, power grids and AI data centres",
+   "link": "https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/",
+   "source": "EU-Startups",
+   "amount": "€25million"
+  },
+  "olivaw": {
+   "company": "Olivaw",
+   "announced": "2026-12-03",
+   "headline": "Munich’s Olivaw raises b2venture-led seed round to unify robot fleets",
+   "link": "https://tech.eu/2026/12/03/munichs-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets/",
+   "source": "Tech.eu",
+   "amount": ""
+  },
+  "gemell": {
+   "company": "Gemell",
+   "announced": "2026-12-03",
+   "headline": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
+   "link": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/",
+   "source": "Tech.eu",
+   "amount": "€1.3M"
+  },
+  "initiativ": {
+   "company": "Initiativ",
+   "announced": "2026-12-02",
+   "headline": "French EU carbon trading fintech Initiativ raises €4M",
+   "link": "https://tech.eu/2026/12/02/french-eu-carbon-trading-fintech-initiativ-raises-eur4m/",
+   "source": "Tech.eu",
+   "amount": "€4M"
+  },
+  "lionvolt": {
+   "company": "LionVolt",
+   "announced": "2026-12-02",
+   "headline": "LionVolt raises €31M to drive European battery innovation and manufacturing",
+   "link": "https://tech.eu/2026/12/02/lionvolt-raises-eur31m-to-drive-european-battery-innovation-and-manufacturing/",
+   "source": "Tech.eu",
+   "amount": "€31M"
+  },
+  "derive": {
+   "company": "Derive",
+   "announced": "2026-12-01",
+   "headline": "Derive raises AUD $2.7 million seed round led by Black Nova",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcVFjZkF1RUh2NDBlYmtZb3ZvclJIS0JENUljbnVHUDNuQzI2Z2hTQm9xQlZJWV9qdmZfSFFTTVBRSXJTSmxobmlQVlFZS1c1U0ZzRC1ObndqWS1NaUtvd0ZLS2FjbzV0dFA0ZmE1NzFOQmVybkFJRGNTM29EbHdOdjczc0NxY0V4cHV0aVh3WQ?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$2.7million"
+  },
+  "soket ai": {
+   "company": "Soket AI",
+   "announced": "2026-12-03",
+   "headline": "IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQamJ6Y2JWdTZDS1JzQ0lEVWg4RVRKOU55UmJsYl9vZzJfWHBMd0UzZmhYc3RlcnB2enZPS09ZMGhWaExiRDN6SEdVaHdsZnloX3JBRk1PVGt0UE5vTkVnU2h1MnUwYVlDN1VhM1VOaVA3Ym1KRkZqYjBMZjQ4QVV6X0lnSXQ4X1gzZy1ob2RfV3ZoYzdFaldVbGFwaW90MjZTNTR4S2V6V3NqQ2hsazktQ2owandzdjBCbEEzQV9pN05pVGw5a05zOExvQ0RfSTZU?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": ""
+  },
+  "cenotian": {
+   "company": "Cenotian",
+   "announced": "2026-12-01",
+   "headline": "Cenotian Raises $48 Million in Pre-Seed Round",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMW9MQWpsVHNuMUtNVzJOd3oxTGFFUzhkQzRJOGVmTVdIa1phT1Z0RWZPcGkxOC1UQjNlQW1vWHhKeFZVanRTNWUzX3EwVE9PT01DbEJ2SzJWNTFpeUs1aUNYTWJhaXNwZ3lhSlphX01CVHJQRDVNUTlEcWpUQVppWjZOYVU3UUk?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$48Million"
+  },
+  "emode photonix": {
+   "company": "EMode Photonix",
+   "announced": "2026-12-02",
+   "headline": "EMode Photonix Raises $1 Million Pre-Seed Round",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFRhZ3QxdE5hbkdfNDk1Um8ya0hQV2c1THh2d3dPLWtsbWUtRVNJWmNxZTRkYjNPLXFTb2tKNndabGJod2c0R0RKb1BlUnhzUlVUbGo3andwN3NXektaQUhoR1BDbzRmTFVxSDJJa3k3OGpkWWxnMUhXWUlFdlhGa2JUQ1JDZ2xaa0FDakRNSDZaSWdnY2ZNSQ?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$1Million"
   }
  },
  "seen": {
@@ -955,18 +1051,22 @@
   "rewire|juniordatascientist": "2026-11-30",
   "mendix|enterpriseaiengineeremeaintelligencecenterx": "2026-12-01",
   "capgemini|aiengineer": "2026-12-01",
-  "wsp|aiengineerti": "2026-12-02"
+  "wsp|aiengineerti": "2026-12-02",
+  "beamery|datascientist": "2026-12-03",
+  "efinancialcareers|aiengineervicepresidentciti": "2026-12-03"
  },
  "notified": [
   "433|jraiengineer",
   "aecom|appliedaiengineer",
   "algo1|graduatemachinelearningengineer",
+  "beamery|datascientist",
   "bpukretailcareers|datascientist",
   "capgemini|aiengineer",
   "capgemini|datascientist",
   "efinancialcareers|agenticaiengineerassistantvicepresidentciti",
   "efinancialcareers|aiengineerplatformcrisil",
   "efinancialcareers|aiengineerpythonavpciti",
+  "efinancialcareers|aiengineervicepresidentciti",
   "efinancialcareers|appliedaiengineerequitiesdesksselbyjennings",
   "efinancialcareers|forwarddeployedengineeravpciti",
   "efinancialcareers|juniorgolangengineergenerativeaiplatformsciti",
@@ -1003,7 +1103,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1796224408.173158,
+   "at": 1796318679.48035,
    "rows": []
   }
  }
