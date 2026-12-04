@@ -1007,6 +1007,30 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFRhZ3QxdE5hbkdfNDk1Um8ya0hQV2c1THh2d3dPLWtsbWUtRVNJWmNxZTRkYjNPLXFTb2tKNndabGJod2c0R0RKb1BlUnhzUlVUbGo3andwN3NXektaQUhoR1BDbzRmTFVxSDJJa3k3OGpkWWxnMUhXWUlFdlhGa2JUQ1JDZ2xaa0FDakRNSDZaSWdnY2ZNSQ?oc=5",
    "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
    "amount": "$1Million"
+  },
+  "warpware": {
+   "company": "WarpWare",
+   "announced": "2026-12-02",
+   "headline": "WarpWare Raises $3.5M+ Seed",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10cVYtdjBSN3JVdW9keVlzRXoxQnFYRXRzQXRPUDBXakc2Y3FENnJBd2NuZnREUnRySHhyemg4WGc2Yms5cElnOFp0bnVab3lEdEtiOENwVVlmNjZ0aTNxUg?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$3.5M"
+  },
+  "sme": {
+   "company": "SME",
+   "announced": "2026-11-25",
+   "headline": "UK defence, autonomy SME raises USD70m in Series A funding round",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGtZeFgxNzZyZTRSRFhTWndvUE5NTXdLTnZIQ0RPaGVzYWpfNWdScHhuRjU5Skxva2FuS05EaC1QRl9nR1RyamtlaEh4M2hvYWVraVNjM3Z2UWVtckVOZHNvUnRFd2dybEZaeGYxTVg1LTZOVmVCQ2dEMmxKTUhjQlk2WEdTN2UyY1FSeW9adE5QelY4WnF4SUdKdTZ2RFFlemI0?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": ""
+  },
+  "nuvacore": {
+   "company": "Nuvacore",
+   "announced": "2026-12-01",
+   "headline": "Nuvacore Raises $200M+ Series A for AI CPUs",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3B5d01LQWM5VUl6dHlPZkpTbHRxUmdVTXM3VUdhQlB4VnJtbnN5MHBGUmNYTnVPd0txbDJ4QXVMN3JITkhwZ3hCUWlxN1NucXQ5SnFMdW53UWhBZXRkaFFzTzYybEoxVW1ZRG1GLWtvN1ExLWVtQmpDYk5RREdxQ2s4bmZYZDAzX3VIZHZB?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$200M"
   }
  },
  "seen": {
@@ -1053,7 +1077,9 @@
   "capgemini|aiengineer": "2026-12-01",
   "wsp|aiengineerti": "2026-12-02",
   "beamery|datascientist": "2026-12-03",
-  "efinancialcareers|aiengineervicepresidentciti": "2026-12-03"
+  "efinancialcareers|aiengineervicepresidentciti": "2026-12-03",
+  "imc|graduatedeeplearningresearcherlondon": "2026-12-04",
+  "itilitybv|junioragenticaiengineer": "2026-12-04"
  },
  "notified": [
   "433|jraiengineer",
@@ -1090,6 +1116,8 @@
   "https://www.ycombinator.com/companies/seeing-systems/jobs",
   "https://www.ycombinator.com/companies/servo7/jobs",
   "https://www.ycombinator.com/companies/zalos/jobs",
+  "imc|graduatedeeplearningresearcherlondon",
+  "itilitybv|junioragenticaiengineer",
   "itolrecruit|junioraideveloper",
   "itolrecruit|traineeaiengineer",
   "marshallwolfe|datascientist",
