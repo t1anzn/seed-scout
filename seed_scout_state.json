@@ -1031,6 +1031,46 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3B5d01LQWM5VUl6dHlPZkpTbHRxUmdVTXM3VUdhQlB4VnJtbnN5MHBGUmNYTnVPd0txbDJ4QXVMN3JITkhwZ3hCUWlxN1NucXQ5SnFMdW53UWhBZXRkaFFzTzYybEoxVW1ZRG1GLWtvN1ExLWVtQmpDYk5RREdxQ2s4bmZYZDAzX3VIZHZB?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": "$200M"
+  },
+  "gaidly": {
+   "company": "Gaidly",
+   "announced": "2026-12-03",
+   "headline": "Google-backed Gaidly raises pre-seed to sell influencer travel itineraries",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWhYRTdVaE5qU2FZdXdNa2hzV2JYTkJPYW91ZUZUTlo5ZThadmxVdkk1ZkprSEhmOUE1alNIdTl1N0pvaThua3d3R1FyQnU5RG9zUTF3cVI4Z19yMDc5bkFOcVl3Z1FjNGp6Mms3ckhydkhHSTRZUTVhYzJneVk3Z1FyaDBRVXhSUjhLYVg4Tl9VcUlyOE80RndPYXJLS09KRExwWGw1bnhkZnVO?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": ""
+  },
+  "caelus space": {
+   "company": "Caelus Space",
+   "announced": "2026-12-02",
+   "headline": "Caelus Space Raises $3M Pre-Seed to Predict Infrastructure Failures with Satellite AI",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnVqRnJKUFV4RlRFVWRUMkE5c243cjdsdDJYVWowOWE5NnkxMHVGSTZHWlhRZ1ZlWmpmNXBETDBQY3dxRHlmYlpseFRlbFRhc0xGR1p3TWx6aFh2WXJPTUtPbGx5VjZmR19tRDZ2R3RtX3BLbHJOeEM1amF6cUNBMEdrckZKb3BMQ2ZSUThRVnBVVDh6U3lOaDF2WWR2Q2VWZ0JNalVqdHFJeFJkUFN6aUhaZ2J4MU5BTDR2R3VpSQ?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "$3M"
+  },
+  "snapp": {
+   "company": "Snapp",
+   "announced": "2026-11-10",
+   "headline": "Snapp lands $4.6M seed to build AI sports analytics",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGpQSHlNNWRPaGNwZ1pIRFlaMkhlbWNZck8teEtWcDZrODgxMFVMX2xGLUxySkxFOVZFRDFvakh4akxYb2lqdmFSdDNyczhGQWVGdGRRSHBqUUJ1M2hoWG50bllwcWlKNzFyaTI2MDJXeVE0b3JnaEVzMjNlY1ZvSDBRaHU3R19EWnNaUA?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "$4.6M"
+  },
+  "sparxity": {
+   "company": "Sparxity",
+   "announced": "2026-11-13",
+   "headline": "Sparxity Closes Series A, Bringing Total Funding to $90M for Sparse-Native AI Chips",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0t2WlY4Q3JNUVhuczdBMnIta0tnXzZWZEpDY3VrZHM4YWxmM1pJUHQ5QXdROV9vZUJoZnhVb2I5NUV1Q0JSRzlXRGJfLUNpWWdXMzNFNWloVkVETGhHTkhfeE5FQTh0eG5sLW1kcEFQUUtGWkllc2dFdFJfYngwZ0hCcGxXbW9yd1NLNF92Zi1Ua0VhenR6N295emZpc1RkN1ZnMUhvSVFUTFNCeU9EWFVVUXY3TllMZjBV?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "$90M"
+  },
+  "roger healthcare": {
+   "company": "Roger Healthcare",
+   "announced": "2026-12-03",
+   "headline": "Roger Healthcare lands $30 million Series A to take the paperwork off nurses’ plates",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmw2Z3VLUGdOWXdRazZTb3dEY21UM0RPaFZMS2FxMVNkdkh2N0RITFo2eTJ3SUx1VFhzbmtxWlBhVjkxOFZkelJVQXUyUGlRemJhOG1rdC16RzEwV1R1b3RPTG9KSmJKXzdpRlFvaHViWW16RnhTSklDVk84Q1J3WTNiZUFhbWRmRDBxNkloLWF2R2tIY1MtTUFldzJHeDVreFpFdzlWTXR5UWw2MU45RmJsWm8?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "$30million"
   }
  },
  "seen": {
@@ -1079,7 +1119,9 @@
   "beamery|datascientist": "2026-12-03",
   "efinancialcareers|aiengineervicepresidentciti": "2026-12-03",
   "imc|graduatedeeplearningresearcherlondon": "2026-12-04",
-  "itilitybv|junioragenticaiengineer": "2026-12-04"
+  "itilitybv|junioragenticaiengineer": "2026-12-04",
+  "cuspai|researchengineermaterialsfoundationmodels": "2026-12-04",
+  "marshmallow|juniorpricingdatascientist": "2026-12-04"
  },
  "notified": [
   "433|jraiengineer",
@@ -1089,6 +1131,7 @@
   "bpukretailcareers|datascientist",
   "capgemini|aiengineer",
   "capgemini|datascientist",
+  "cuspai|researchengineermaterialsfoundationmodels",
   "efinancialcareers|agenticaiengineerassistantvicepresidentciti",
   "efinancialcareers|aiengineerplatformcrisil",
   "efinancialcareers|aiengineerpythonavpciti",
@@ -1121,6 +1164,7 @@
   "itolrecruit|junioraideveloper",
   "itolrecruit|traineeaiengineer",
   "marshallwolfe|datascientist",
+  "marshmallow|juniorpricingdatascientist",
   "mendix|enterpriseaiengineeremeaintelligencecenterx",
   "prosus|juniordataaiengineerfinance",
   "rewire|juniordatascientist",
@@ -1131,7 +1175,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1796318679.48035,
+   "at": 1796417582.5838196,
    "rows": []
   }
  }
