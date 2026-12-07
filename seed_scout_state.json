@@ -1095,6 +1095,38 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRmtNMjRQUmVEUUtKMVBKb1hoNFAwVGVidzBzU1NqYkNIbXh4TFR3YUZ4QmpDZHBiWnBycjZ6OW5ocFdacFpaeU5RYmN4dS1fTDN3?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": "$1"
+  },
+  "sky spy": {
+   "company": "Sky Spy",
+   "announced": "2026-12-07",
+   "headline": "Sky Spy raises $6.7M to expand its signal intelligence capabilities following successful deployments in Ukraine",
+   "link": "https://tech.eu/2026/12/07/sky-spy-raises-67m-to-expand-its-signal-intelligence-capabilities-following-successful-deployments-in-ukraine/",
+   "source": "Tech.eu",
+   "amount": "$6.7M"
+  },
+  "machina games": {
+   "company": "Machina Games",
+   "announced": "2026-12-04",
+   "headline": "Machina Games raises $5.25M to develop new puzzle game experiences",
+   "link": "https://tech.eu/2026/12/04/machina-games-raises-525m-to-develop-new-puzzle-game-experiences/",
+   "source": "Tech.eu",
+   "amount": "$5.25M"
+  },
+  "american-estonian sky spy": {
+   "company": "American-Estonian Sky Spy",
+   "announced": "2026-12-07",
+   "headline": "American-Estonian Sky Spy Raises €5.8M Seed to Scale Signals Intelligence Systems Tested in Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPek5KTDVadmtST2VNYWI2UnFzc1Q3Q2VyWlBCcWg2TVNHa1dvQzdfWVJkT1BzZXZFbFVReWcyaHFkbVowaEZrLTVhYWduRlNXSGc3UkdaS042aXJ1UDhHQlNncGxoS29xUlJSb2NtSDBXVk51MFh5dnVEMjVGaG83TTZVWC11ZGtmeGYxU2lWYkFkb0s2dDNCeElWbVdTVlhIdVgzVFllbjRPeVBOQll1dnNPQTF6c3VUMW5KU3ZvV0xaTUw2cFJPUUNTaw?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "€5.8M"
+  },
+  "arondite": {
+   "company": "Arondite",
+   "announced": "2026-12-07",
+   "headline": "UK defence AI startup Arondite raises $30M Series A led by HV",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdTlBNzRMZnVSSUFNZDV3cVlZcUdKMU9TWDNwcFVxNnd0ZzZlY01QRDluOXVPZ0kzOWJmU0JzaG9QVk9lZFVpMXBEcGcyN0ljV2lBUF9TVTRpLS1Qc0hpM1BFQ3M5TUZTelZtSEx0c2k?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$30M"
   }
  },
  "seen": {
