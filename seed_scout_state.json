@@ -1167,6 +1167,86 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDRvdEQ4WjVjbWtmWjlDUTQyUGlwcG5LWUpkTmZjYkM5TXpFUWpsb0hKQUFTZXhmY0VBQXRzejI1akl5TlY2SDdmUlVCa2tmTlB0aVQ3MGFEaEJKdG5sVGg5SDd3TWhBUWVwVWU0MWpVYnMzNUdFU1pwVUpKanVGRA?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": "$1.2million"
+  },
+  "potenix": {
+   "company": "Potenix",
+   "announced": "2026-12-08",
+   "headline": "Potenix raises £3M seed to boost renewable gas output with AI",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0dHdnZpRmh0aW94UmZlcXg3RFlMY0VvNmdreThqZXZqemVVNS1iWnpLWnR1MFpUN01BMmllQnJlUWFGZ1BUQjRLTkYxTmxhSU9kcEJ4N19ueERDczVMZUVRMWh6dnd4aDYzWWV6ZnNDa3pxWHNDLXladzBRSWRxdHFlTmVuejdvRmh0RFZxM0hvb3A5Z3hldDB3?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "£3M"
+  },
+  "apptor": {
+   "company": "Apptor",
+   "announced": "2026-12-08",
+   "headline": "Apptor raises $5.5M seed to put AI agents in charge of customer outreach",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWi1GWWxiUnQyMHA4VExSSjZveU05VVRTMTBXS3BEY3R1aEQ4U1M5ZW1uU2hFZGpuRkN0X3dROGNRTFJjSkpVNTdRLXdGTlNJaUVSX2VkbUxNeUg1QjdVQVY1N2Q5WFV1cy1lbEtxWkhOUVl5RTRiUEdudU9KN0dhYUQxeERTODV6Z1JTMmRrM3UxUENYNHJ5dm5oZkoxV3lMb1hXRkFqMEc?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$5.5M"
+  },
+  "inco ai": {
+   "company": "Inco AI",
+   "announced": "2026-12-08",
+   "headline": "Inco AI Raises $45 Million in Seed Round",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDVrdDNjdGhGNGQxWExpOUI1TjFSNDFvTWNSTWtxOXB2akFNZlNDaVlzVTgyYmhiUmlBNklYeFEzQjZEdDZkNDJMYzNOcDVvSVdNeHRDQkhYZG9kd01iM0l5ZVA2MFI3RXd3ckhwSUhLTmZ5UlBsc2ZlanNVVU5YSko0OUpxWTBWYWxHZE43Ylk3Q0xPLTYycW5fbVAzT0JGaWxsbA?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$45Million"
+  },
+  "apptor ai": {
+   "company": "Apptor AI",
+   "announced": "2026-12-08",
+   "headline": "Apptor AI Raises $7M Including Seed Round to Grow U.S. Commercial Team",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTVoa3lVMTZtMDdFQnJzVzE2eUJZZzJVTVAwMkYtaUx2bUstMkVVbUVOb2ktakpHTWUtQmV6ZDVpN1ZhZmMtOEFrVkVHeDJNbmFZTlJVZU1jekpyamQybUpzS2I1WFppQ1VlZE1LNWZTaS1DTHNySXB3NFRWSThSMkRDRjdUYUJfVGw5YUpTRFRfczdE?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$7M"
+  },
+  "verra space": {
+   "company": "Verra Space",
+   "announced": "2026-12-01",
+   "headline": "Verra Space Raises $3M Pre-Seed for Physics AI",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40MjNZT2dLcE9mT2JMbUNzLVI5QXBwWlAtODBmOGhNQ0dFQWdKQ1J3NnJVRkZxNVpVeEItSl9QczZtXzF4LVVjQUk2Ql9jNEk1LTU1WXJKWS05eVp6RDA1dm1USW5OaEJiRHpFQ29WbF9Xd2VMbUl5NUZsWQ?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$3M"
+  },
+  "govai": {
+   "company": "GovAI",
+   "announced": "2026-12-02",
+   "headline": "GovAI Raises $10M Series A and Launches AI Agents for Local Government",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHpYLWdpczBpRExqdmFLOG1rUE50OGFGem42dUlHc2I1OFRhZXBENElVQ3ZhUnN5Uk9SUnNETUZ5YzVYM1FQYU04dDR2bHBWSUZrbzJGNHlHRFZCNFNjblgxcmFrZG1sTzVzeXFFVTd5X29GX2FaMERZM3IyRTZQN0VoOUp4YUhwbFVvcUJIRWlZYUpvZ3c?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$10M"
+  },
+  "ora": {
+   "company": "Ora",
+   "announced": "2026-12-02",
+   "headline": "Ora Raises $75M Across Seed and Series A to Build an Agent-Ready Web",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTlRrNHRvYjFDTVFrYWU5MzRIWGhJajVoSFVzWGtxTVNBaEJ4ZDc3blV4QWU2dzA0TlREejYtVlhZWDNqTzBUUGNRV2lQLU1hLTBrU29yaUFLeF8wUVRIaHVKT0piTXFfLTR5VU5JdF9DSDZYTEhUcUp2THByVHZFbTNla3pzckROZmJQcVNPQTBxWWc?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$75M"
+  },
+  "sones": {
+   "company": "Sones",
+   "announced": "2026-12-08",
+   "headline": "Sones Secures $1M Pre-Seed for AI Agent That Acts as Users’ Digital Representative",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUJ3Y1BfZzVsOTVZSUtKT1Y3aWhVdXpzM1dkQUlBTDFGSzFnS2NJODdpdlVRbTVlV0pFU3hKMGRWZ1ZTRzFaSjJOUjlpQlVmSEkyZzZ2Z1RzOVhESExiR09zMzBLZjBma0M2Ym0zUmRqUzdwbGZEQ1FhMkhGeks5d1IzMFUtUXJfVTVCel9PZjRRVy1vckdOWWhLRTgxRjFzWUFQZ2tTLURBZUg2TWkxU1F6LU5rY2M0Y2c?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$1M"
+  },
+  "donna": {
+   "company": "Donna",
+   "announced": "2026-12-08",
+   "headline": "Donna secures $12M Series A to expand its AI-powered field sales platform globally",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWm5zNjFvTDBCYnZEUTVpVXNLMFpST3JuNkJ6WHJzTFdnc2dYdHFmaVJtZnJlT2dZa2ZFckdrMDQ0TkstX05hblVFVWN0WnU4eFVZMEZDbnhBOVRPa3QtUlMtTUJfRTVTX2x2LUFxbTdhUlQyaWtSckVrOUtTVnBMNjlHc1I0Q1hNNmNLSXhSXzFJWjhVMy1JT1pGYlBYRlF1Xzg4Z1JOWVZsZ1Ixd0E?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "$12M"
+  },
+  "applied impact robotics": {
+   "company": "Applied Impact Robotics",
+   "announced": "2026-12-08",
+   "headline": "Applied Impact Robotics Raises $5M in Series A Funding for Oil Tank Inspection Technology",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYWMxM0plZWd6WWwyY0lpMkgycTJBTHRRZF9DTm96Xy1xMWNnanhrNUk1SWhsMUZUUmdKbVk5VmFidVdDRmVXUlpDblI3RVRsQ3pLSFVXVGxSeVVzZTNNaUJSaU1xYmprYXZvWFk2QWh0RmUtbUZGdFh0QlFNcElqWjdzWmVpOWhzRUJoLUloT1BJSFdSeDJKeU5hamV0SUJuTG81SWk4V3p4WmwtYUJUM0E0cHV0c1d4Z2Z4WUt6SzM5N2VY?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "$5M"
   }
  },
  "seen": {
