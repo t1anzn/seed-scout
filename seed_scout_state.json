@@ -1127,6 +1127,46 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzdTlBNzRMZnVSSUFNZDV3cVlZcUdKMU9TWDNwcFVxNnd0ZzZlY01QRDluOXVPZ0kzOWJmU0JzaG9QVk9lZFVpMXBEcGcyN0ljV2lBUF9TVTRpLS1Qc0hpM1BFQ3M5TUZTelZtSEx0c2k?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": "$30M"
+  },
+  "tuner": {
+   "company": "Tuner",
+   "announced": "2026-12-07",
+   "headline": "Tuner raises $1.5M pre-seed to test voice AI agents",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3phM3N3OW9iTmNhWHJ6RjJGMVVZcjc2TUJTOC1pUHUtOFB3bkZvWDZGTUktY19xUHBsQThoYnNMRFdxa0VjeTlWUnBoRm1VZmZRNjFLd193U0ZkcHRwZUZYQWlGMDVsZ1NrWjNVLXRoczZocHoxUzhZT3NmSFNmaVRXR2tZaWM0aUg4cw?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$1.5M"
+  },
+  "kora": {
+   "company": "Kora",
+   "announced": "2026-12-07",
+   "headline": "Four months after founding, Israeli cyber startup Kora raises $20 million Seed with b",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LZS1jaXI5dDQ3dEFHTHRfbHBCU1pIMWRZWmtzT01hRWZDWDV0dTlOUkpXTzRWQzF2R0dFQWNaWmZmRlpJSm04T19sNUpVUWRTYXhieG9JbWxKQ1UtQ01tUVI3VWpNMEdZ?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$20million"
+  },
+  "general inference": {
+   "company": "General Inference",
+   "announced": "2026-12-07",
+   "headline": "General Inference raises AUD $7.6 million seed round",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR05qOThKTUFDRTMzeDBYRmE5a2Y4QjAwYlVvYTI4ZzRUaHhFbzgwejJOTmxRVWVqZDZaT2ZmVjRabnliNkRfUjlFNHRFUTVqUzF1TXYwNm15OFJRQTB3NjljTTFGYmhoYkpLNjlvZTl0eE9lR3lOdjZhSEYwbUZnTXk4S3Z6ejA?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$7.6million"
+  },
+  "qiz": {
+   "company": "QIZ",
+   "announced": "2026-12-07",
+   "headline": "QIZ raises $19 million Series A as AI accelerates the race to replace vulnerable encryption",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrNE1lRkFYMS1UWFd1VTZkcTl2ZGl5RmJFRlVXNDVIS3JxT3llSFo1aldqZ04zNmZpdWhuWThIdkFxZ2hJb1dIbF9iRmZrelpXRlFwMWNLUy1kQ19PUXlqSm9wWndqZER0?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$19million"
+  },
+  "retailhub": {
+   "company": "Retailhub",
+   "announced": "2026-12-07",
+   "headline": "UAE’s Retailhub raises $1.2 million in seed funding",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDRvdEQ4WjVjbWtmWjlDUTQyUGlwcG5LWUpkTmZjYkM5TXpFUWpsb0hKQUFTZXhmY0VBQXRzejI1akl5TlY2SDdmUlVCa2tmTlB0aVQ3MGFEaEJKdG5sVGg5SDd3TWhBUWVwVWU0MWpVYnMzNUdFU1pwVUpKanVGRA?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "$1.2million"
   }
  },
  "seen": {
@@ -1231,7 +1271,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1796589332.8753247,
+   "at": 1796704172.4354868,
    "rows": []
   }
  }
