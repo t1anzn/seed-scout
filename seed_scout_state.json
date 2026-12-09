@@ -1279,6 +1279,46 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmI0STNSMWxnUklpMGFaVFNlQ1NnRlF0WDNjQlE4VmRtaTlQRmtvMmlEZEVic3lpRWx6X2ZxeXBxU0ZMX29VMUxZdkJIMjZRNFJiTWtweE85dTNDMnBGMnRvbzJzS21YMVFwa3dfcGF1WGpuWnFHeVFKVm9zVTNISUJidUtYdWs3ZDZxUzM4MEZPYnFUWVNGS2tNdmRlN2dhQ2oyVmYtVHdHVEgzeUtR?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": "$18million"
+  },
+  "nexus additive": {
+   "company": "Nexus Additive",
+   "announced": "2026-12-09",
+   "headline": "Nexus Additive raises $4.6M seed to inspect metal 3D printing",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFBpTWJNQ3JNejl2czEwempSSGNLS0ZLcVkyc1dfUExhQkxRZElKWjNFUEh4Ql9FeHMwV3ZBZGhYUmNvRG01N3RrQzVNdnp2QktxcEdhTkJaR25rdlNTUHhwV0hKbFYtMEhwalk5X1JzZk9ubk9kUDhYOUZDWlREMUdVQkp1Y3VQekxIZTcxWFFSLUpvMVFUUDRB?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$4.6M"
+  },
+  "burger index": {
+   "company": "Burger Index",
+   "announced": "2026-12-09",
+   "headline": "Burger Index Raises $4M Seed for AI Food Data Platform",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdjlFSWxZdy1KNi1OWGRHUnd1d3dyZ0JreXNlQlB6MDBQQndsYVNCZEZMQXhMQWRZd2ZsdGJ6b3BLbjZTVWZsZ1pIWWFWXzVhV2J1V0UtdTJ0bGZBM3ItcDk5UUJuNENNUlVLbGlFX2VqVm9kdVpzYWhpb1hSa3drQ2NWOVpwWTJ6MjVMTXVPZlozWjBKbVVPMFR4T05iVDVzUG5UX3lsSFpOTEx0SFNxZTE2c3d5Um56OVRBV1RHMA?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$4M"
+  },
+  "pangram": {
+   "company": "Pangram",
+   "announced": "2026-12-03",
+   "headline": "Pangram Raises $50M Series A Led by a16z to Expand AI Detection",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFVBSXl5SVdMTnBRRkx4cGJQTnBRcUtST2t1RmcxXzA0aHZkRFZwRzBzOVRHdEw3NDVvejFQcndZTGpEVUI2VjRjUExJT3BFVmhBamlIUUQwZjEtNGVqMVN4RXRCT1p5a0FkVzRYeklWUTByanVrVVkxdHFvRjJXWkMzazNKbURoWjVOVGYtOW5TVHNO?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$50M"
+  },
+  "app builder hercules": {
+   "company": "App Builder Hercules",
+   "announced": "2026-12-09",
+   "headline": "AI App Builder Hercules Raises $41M Series A Led by General Catalyst",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWVZV2pYX1lqVUZjRDd4MmlRWURLdjlhQkphb3dDSS1uY0p2M2Fza19iSXF4UzZRQnJIR2lDQXNHaWVwOFRNXzNJdGZScGxBWm1pckxNUTVNTlMxZmR5RDVKY3d3d2hEdTYwVXRudTJHYzBNazktbHM2d2hLS0tucEFQby1McUxmUjdNRl9SRzk0Z3c?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$41M"
+  },
+  "pheno therapeutics": {
+   "company": "Pheno Therapeutics",
+   "announced": "2026-12-09",
+   "headline": "Pheno Therapeutics Raises $24 Million in First Close of Series A Financing",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDE3Y21KZ1ktdlgwc1hJN1VmVmdiVzJ3b2c1NVp4REVIS1VzbjQwVVduM3FIWUxXa2c2Ym9SN2hHekNCV3FiQlhfY05XT1owUXRFelJHb1E3U2JYUDM5Qk1FNmsyRW1KNzBaVnJqenRpWGREY0hEdUx2MWszaWZ1UUJnczZIUUIzNE9BYUpYYTA?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$24Million"
   }
  },
  "seen": {
