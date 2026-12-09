@@ -1247,6 +1247,38 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYWMxM0plZWd6WWwyY0lpMkgycTJBTHRRZF9DTm96Xy1xMWNnanhrNUk1SWhsMUZUUmdKbVk5VmFidVdDRmVXUlpDblI3RVRsQ3pLSFVXVGxSeVVzZTNNaUJSaU1xYmprYXZvWFk2QWh0RmUtbUZGdFh0QlFNcElqWjdzWmVpOWhzRUJoLUloT1BJSFdSeDJKeU5hamV0SUJuTG81SWk4V3p4WmwtYUJUM0E0cHV0c1d4Z2Z4WUt6SzM5N2VY?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": "$5M"
+  },
+  "innox ai": {
+   "company": "Innox AI",
+   "announced": "2026-12-08",
+   "headline": "Hong Kong's Innox AI raises $5M Series A for business automation",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUFlpM3cwem5hUDdoTmdBUUlNdzRqMVB4QzRLWTR0aV80NV91blVaZjZTNWhhY3NWTG9kSjExaXE5SVE2MEdld1NVNUNyRkpmeVczamUtbVliM1VGRk92YzRlQzJ4TlFHQ01vWmFGWTFWSjdYOVJqZGl6TnBsTEZGRkwzZ051bUM3cjU4RVlqb1pjZ1FxeXpIYktmYmhuUQ?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$5M"
+  },
+  "zo": {
+   "company": "Zo",
+   "announced": "2026-12-08",
+   "headline": "Zo Raises $20M Series A to Let AI Agents Work Together",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ3RwRy1pU3VSRU5xTy05TC00cUo3Q1VUSnF0T0ZUQUc0b3VHc2FjeU1IMkx5eUdyb05VczNQc1Ywc01PcE53MUlYNzY0TThZWmhvNVM2RjBXRkh3cG16NnN3ZVVNc3Ntb2RBeU9yRFFHOXBhdm9RQ0Zsdy1wMmFPNjUwVXdrY1RRcnJsSDZMMHhILVc2RTV5VEMwTFEtTkdUMkZKUENR?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$20M"
+  },
+  "ocean atomics": {
+   "company": "Ocean Atomics",
+   "announced": "2026-12-08",
+   "headline": "Marine Nuclear Startup Ocean Atomics Raises $75 Million Seed and Signs Research Pact With US Navy Reactors Office",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByaFM2TEhxbnAtUTNmX1VDV2Y4MHcxYk5tS2lQT3oyXzJLV1lIZ093YnRrVTktRlUwYzltV1JsajVNTU9VM0x3d0lpb25velVzaWQw?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$75Million"
+  },
+  "concept": {
+   "company": "Concept",
+   "announced": "2026-12-08",
+   "headline": "Concept raises $18 million seed round to expand enterprise AI agent rollout",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmI0STNSMWxnUklpMGFaVFNlQ1NnRlF0WDNjQlE4VmRtaTlQRmtvMmlEZEVic3lpRWx6X2ZxeXBxU0ZMX29VMUxZdkJIMjZRNFJiTWtweE85dTNDMnBGMnRvbzJzS21YMVFwa3dfcGF1WGpuWnFHeVFKVm9zVTNISUJidUtYdWs3ZDZxUzM4MEZPYnFUWVNGS2tNdmRlN2dhQ2oyVmYtVHdHVEgzeUtR?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "$18million"
   }
  },
  "seen": {
@@ -1351,7 +1383,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1796704172.4354868,
+   "at": 1796795422.4315693,
    "rows": []
   }
  }
