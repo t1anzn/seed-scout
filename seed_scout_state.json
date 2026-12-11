@@ -1319,6 +1319,46 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDE3Y21KZ1ktdlgwc1hJN1VmVmdiVzJ3b2c1NVp4REVIS1VzbjQwVVduM3FIWUxXa2c2Ym9SN2hHekNCV3FiQlhfY05XT1owUXRFelJHb1E3U2JYUDM5Qk1FNmsyRW1KNzBaVnJqenRpWGREY0hEdUx2MWszaWZ1UUJnczZIUUIzNE9BYUpYYTA?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": "$24Million"
+  },
+  "beebop": {
+   "company": "Beebop",
+   "announced": "2026-12-10",
+   "headline": "Antwerp-based Beebop raises €18.4 million to ease power grid constraints and meet AI-driven energy demand",
+   "link": "https://www.eu-startups.com/2026/12/antwerp-based-beebop-raises-e18-4-million-to-ease-power-grid-constraints-and-meet-ai-driven-energy-demand/",
+   "source": "EU-Startups",
+   "amount": "€18.4million"
+  },
+  "minml": {
+   "company": "MINML",
+   "announced": "2026-12-10",
+   "headline": "London-based MINML raises €8.27 million to acquire and develop its own mineral projects using AI",
+   "link": "https://www.eu-startups.com/2026/12/london-based-minml-raises-e8-27-million-to-acquire-and-develop-its-own-mineral-projects-using-ai/",
+   "source": "EU-Startups",
+   "amount": "€8.27million"
+  },
+  "agentphone": {
+   "company": "AgentPhone",
+   "announced": "2026-12-10",
+   "headline": "AgentPhone raises $4.5 Mn in seed round",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjMxamM2X3Q4Wlk2Rm11VWIyU3QxZVJxbms4cU80cVNDOEFfN3FrdzAyamVGSi1Hd0VtVlY5WGRGb3BaWHhkTnRWdjRKZTY3ZF94WXQyWDJyQ3h4cFhJNGhqd1RmVDhFLTR1dzlpaXJhblBqODRzVTVmMTg1aDZUOUVn0gGCAUFVX3lxTE5CMzFqYzZfdDhaWTZGbXVVYjJTdDFlUnFuazhxTzRxU0M4QV83cWt3MDJqZUZKLUd3RW1WVjlYZEZvcFpYeGROdFZ2NEplNjdkX3hZdDJYMnJDeHhwWEk0aGp3VGZUOEUtNHV3OWlpcmFuUGo4NHNVNWYxODVoNlQ5RWc?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$4.5Mn"
+  },
+  "latentworlds": {
+   "company": "LatentWorlds",
+   "announced": "2026-12-10",
+   "headline": "AI Data Startup LatentWorlds Raises $31 Million Seed Round Led by Northzone",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLU9kMWpXY0NrMUJwXzctX3B1VHFlVDFfN051cXZtYXFlQlNLQWdRQ0JTcVVZdEVQWXNnWDNuYlMtb1dvU1pHRzBvcVltQXp2OFg0RjlyTjMwVWlZZ3JRTXdYYlpJNW5JSXBGZnpldldqQm9aUk5VbGZ2Q0tZWWVwWV8wakJBTmZhMHJDVQ?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$31Million"
+  },
+  "qiz security": {
+   "company": "QIZ Security",
+   "announced": "2026-12-07",
+   "headline": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmh4LWg3Smd3Yi05Z2phS1hqNFJ2eGhqeUU4UmxvRjFWcnF2ZHZlOEJIQXI4ZnVfWEJQU3paM3V2Uy14YVZzZmJaTmVGUjVvVTBZQnRXbm4xNGR4akhpWnRFaFQzRzRnZTJ0YmVmRWV3aGZNbE9uZzUyVlZINU8wS3cxX010ZjhLR1lseDJJNzhYeGlhMU5HejhxNlBWQ1hKUUxxR0VDaUlVcTdLdlVCd3c0ZVB6OWxpVjJsVEFLaWVqaXRwM0NLMw?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$19M"
   }
  },
  "seen": {
@@ -1423,7 +1463,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1796895726.3128982,
+   "at": 1796968820.1162004,
    "rows": []
   }
  }
