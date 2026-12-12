@@ -1359,6 +1359,30 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmh4LWg3Smd3Yi05Z2phS1hqNFJ2eGhqeUU4UmxvRjFWcnF2ZHZlOEJIQXI4ZnVfWEJQU3paM3V2Uy14YVZzZmJaTmVGUjVvVTBZQnRXbm4xNGR4akhpWnRFaFQzRzRnZTJ0YmVmRWV3aGZNbE9uZzUyVlZINU8wS3cxX010ZjhLR1lseDJJNzhYeGlhMU5HejhxNlBWQ1hKUUxxR0VDaUlVcTdLdlVCd3c0ZVB6OWxpVjJsVEFLaWVqaXRwM0NLMw?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": "$19M"
+  },
+  "konasense": {
+   "company": "KonaSense",
+   "announced": "2026-12-07",
+   "headline": "KonaSense raises $5M seed to govern enterprise AI use",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkhqVlBRRWxNeEJ5eG04UnBqemhvekNMOTJ0RmsyQzVUTDVyVFdNYWpnd2NlaERxUlhqUndWT2R4bjhZRGJCRkhUNmd0NnNPaHowa0s1X2lfR0tjemRPMEl0U0cxXzYxRE00WTJHMDYwTnE4MkxRZHI3bWE4Vkx6a1FqX1lPcFp5YnlrUFZxaw?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$5M"
+  },
+  "formal": {
+   "company": "Formal",
+   "announced": "2026-12-12",
+   "headline": "Formal Raises $35 Million Series A Led by Andreessen Horowitz to Build AI Agent Access Controls",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JOWtOZ3VvNEZ0SG9XUVlWQmk0NHF1NkU2UUdVR2syMFAyQkpsc2U0SVFhRmZBblNJelQzbzZJQkZCQ2daeDhEVkJRVDhPTHlCQ2ZpanNacWx4c1duUmlaQkI2d09ydWtnN0xidGhmUjcyUW41QUpCRkV6bXg?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$35Million"
+  },
+  "dotfile": {
+   "company": "Dotfile",
+   "announced": "2026-12-11",
+   "headline": "Dotfile Raises USD 12 Million in Series A Led by Proofpoint Capital and Companyon Ventures",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MQnd1TXJ1WmJ4WmZwSTktekw3WTBIdDlRWk9xUDhFSkltMXR1SlV4T0ZVeXUxdjZaU1VlbGp5WjN6bHNaWGhIS1N6V09zajlHa0JaeTJoYlRXNnBFbjJQeGtGZlFnN2d0aTd6NlZGV0lCOVVoeXhVaGFlaHJqdw?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": ""
   }
  },
  "seen": {
@@ -1467,7 +1491,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1796968820.1162004,
+   "at": 1797087322.6450624,
    "rows": []
   }
  }
