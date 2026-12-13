@@ -1383,6 +1383,30 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MQnd1TXJ1WmJ4WmZwSTktekw3WTBIdDlRWk9xUDhFSkltMXR1SlV4T0ZVeXUxdjZaU1VlbGp5WjN6bHNaWGhIS1N6V09zajlHa0JaeTJoYlRXNnBFbjJQeGtGZlFnN2d0aTd6NlZGV0lCOVVoeXhVaGFlaHJqdw?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": ""
+  },
+  "hercules": {
+   "company": "Hercules",
+   "announced": "2026-12-10",
+   "headline": "Fig founder’s Hercules raises $41M Series A led by General Catalyst to take on Salesforce and SAP with AI-built business software",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVlNbEdkU0xOTjl5d2JYWThtZHd2RWtOcTdibWloaExwTGExazRBQjcwUmwzRm11Yy1GYlIxQ0liQUZ5dGZ6YTlfMXhQQ0t4Y0pFWVdvZ2l2akVCdW56YmRNbC02dmVIbk1aMHVBaGU4akRvYmUtY21iY1JaTkJsaHRZNWZtdVIxMWpPUHN0NDJUNXhFM1E3TnVIUkk?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$41M"
+  },
+  "hiverge": {
+   "company": "Hiverge",
+   "announced": "2026-12-09",
+   "headline": "Hiverge Closes $40 Million Series A Led by Plural, With Nvidia Joining as Investor",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa1gtNUtIVV85V3d4Wmg5bmFiZ250Z3VWMTNBamtFMWU3UnpSNElYLWpidWhuZGw2TFJyeTVqdEdKRENCN3c2WDVGbkdoejdmbDR2ZVVlYktqdEdNSDZHZjg4Ykt0MFRrSVlQTW5YWk5kT1QtT3NybEFwQmxRU29TYmc5a2I?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$40Million"
+  },
+  "sandbase": {
+   "company": "SandBase",
+   "announced": "2026-12-11",
+   "headline": "SandBase Raises Multimillion-Dollar Seed Round, Tests MiniMax M4 Across 1,000+ Sandboxes in 24 Hours: 3D Blind-Evaluation Win Over Opus 5.5 at About 1/11 the Task Cost",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPemo0M3FyQzBIeEplYmJ1ank4T0RDODdXVE1BTlUtQkFIUWI2SzhsdnNoVDNLODRJVEV3T1g3Nm1pc25RTlpSUjdfR25lQWcyVWJBT0JmZEpQV185Qnl5cnlqeDViNGw1b3VzMTBtanNGUUhZZlpENmF4aklKbWdtYXp1MkVyVDd4VmdXWUlHN0I2SWtCdUZYMEtSeHNfZDJVR080WnhZM2s1MldwbXpqaUNreFJOUTJkSXVpdXk2ZUtVMDZVdFlxUnVoQ1lvV0tLTWpSZXdURXZoRjRDV2tMZEJlOHZ4bE52RUFYZkNLVHhxaEFQS1AyLUcwZXdROUhPcUFZUl83VW5pcldxSUN6c2JyOEJpdmcxdGhBaTZBS3M2WkprWktZZjI4VXVxeEJrVkFPQTk2R3dmYWU1b3hReA?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": ""
   }
  },
  "seen": {
@@ -1435,7 +1459,8 @@
   "cuspai|researchengineermaterialsfoundationmodels": "2026-12-04",
   "marshmallow|juniorpricingdatascientist": "2026-12-04",
   "palantir|forwarddeployedsoftwareengineernewgradukgovernment": "2026-12-11",
-  "palantir|forwarddeployedinfrastructureengineernewgradukgovernment": "2026-12-11"
+  "palantir|forwarddeployedinfrastructureengineernewgradukgovernment": "2026-12-11",
+  "dataiku|associategenaiengineer": "2026-12-13"
  },
  "notified": [
   "433|jraiengineer",
@@ -1446,6 +1471,7 @@
   "capgemini|aiengineer",
   "capgemini|datascientist",
   "cuspai|researchengineermaterialsfoundationmodels",
+  "dataiku|associategenaiengineer",
   "efinancialcareers|agenticaiengineerassistantvicepresidentciti",
   "efinancialcareers|aiengineerplatformcrisil",
   "efinancialcareers|aiengineerpythonavpciti",
