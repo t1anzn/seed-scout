@@ -1431,6 +1431,46 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1JSdVoycWdFQXJGdmtvVG9CTVd3bW41YlJ3ZmZ2YXZwd19EWEYyNkF5OFZidU5laGJfc1Q2UEZINVpTUXZKZnh5ckNodnBlWVR6TUZhdTVxZktXNW5STUFIQmNqMTVmT3YzeEZRQWhrdmREWjRHM2hMNWZINkowYm5FSnZuMk1JMVJFU3lDNHRFRTJGd1N4UlhQdmxhNVdac2pEUkwwZVRtT051cFE?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": "$60M"
+  },
+  "medical products": {
+   "company": "Medical Products",
+   "announced": "2026-12-14",
+   "headline": "Oxford Medical Products raises £14m to bring drug-free weight loss pill to market",
+   "link": "https://www.uktech.news/tech-hubs/south-east/oxford/oxford-medical-products-raises-14m-to-bring-drug-free-weight-loss-pill-to-market-20261214",
+   "source": "UKTN",
+   "amount": "£14m"
+  },
+  "calcore": {
+   "company": "Calcore",
+   "announced": "2026-12-15",
+   "headline": "Paris-based Calcore raises €31 million in Seed funding to bring AI data centres to where the power is - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZkZXTHUzREJpRFdhSzRjNmpYQUk1eXhldXViMlZ6Y2xMYVdBOEE4VFcwQTFsSEp1X1Q4Y2ctZm13RW9jSTR3RjBYVi1Vbm82eHVnMDk4OVZidWJoNWxVVHpueE5lRmJLNDhBajBYcWJzMXZvY3Z0OERnbzFJbDRPMFU0Zmw0ZnMzYlNxTjIwVTltckZYdllleExHaTdPQk5hTnhsa1VKV2kyWmNBV0hUVGVyekFPVjBLRTJmdDN0QUF2MkwtdWtlc3pkR1NuQXFiRElYRg?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "€31million"
+  },
+  "kara": {
+   "company": "Kara",
+   "announced": "2026-12-15",
+   "headline": "Kara raises $8.2 million seed round to cool AI chips with diamond",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLU5Db1pheUo3X3NCMDVlSXl3TXJzSnFSTVdQWXRtMnlnRVNJbG82S0ZfQVJxNEpyeXNhRWhOdHRGWGJwM1ZyMW95SkNUSERRaGdFaWUzdF9SbUNER1RnM2VGcGp4eEFmeDJ3TDNicHp5dUlkMWFoNktnb0xHTFpraWlUS0FLc09ramxxNHBXR3dodzV0RHlQYXBqbEVIN0k3RUVwZGdBb3ZJZGtCY1RwNWpZS185UndFU2tCNEJFbndOUdIBsgFBVV95cUxPSmxmQ1VhZlpvN2pxaHBQa3RoMkhENlZlWVZWWVJFOWlrdTMxTjZlWmJkLW1tTnBCWkJYUExoRlNydU55VXNhWnVwbGhock1Ya00tWDZqMjdoQTl1cFVNaVRmTDRYWWI2TXgxZ0RfUmREblJhVlE2MlBMY2dQc1hPbWFFbHh5OFZQY3hYVVhXUjZKY2RRcnRzc3hVU2c5bWh1QzZUVmFoUFE1U3hYSklRRnF3?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$8.2million"
+  },
+  "zinco": {
+   "company": "Zinco",
+   "announced": "2026-12-15",
+   "headline": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVsNk9IUU03akhWbVNmZk03MnZoZm9lTkduTlhuVTRNNFhCb01QWlE0anB6djdQQ2tBSDJFWnFGY1Z3aG45c0ZtSGdjMVdSWXEzRnkxdDJNb1BVQ1Q0RXhFalo3ZjVYaDFMdC1QX0czbi1EVXdKX1FTVndHQ282V2hZWTVrcC15a0dGYnFFd0l3RUlxcmMyWW85NFdEb1EtZUJvM2VFdllCdHFlTVhsUGd5US0yM0tsc3FfWWtaTjQ3WS1KOVdUTlRfUVF6aDk4V1FCMmRJREt2SHNvZkFBZnBBaE5uVy0t?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "€23.28million"
+  },
+  "hazen.ai": {
+   "company": "Hazen.ai",
+   "announced": "2026-12-14",
+   "headline": "Saudi deeptech Hazen.ai raises Series A funding led by IMPACT46",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUxSSFpGMG9nWHljZ1RUWjNXY1RxaGp5MUNna0pNTkpEMkUzN3lJYld3UHRWUUVyS1dvUnhidXlJUDhXQVowdmJEZGR6eUQxUHhIUXNrX3U5anZHbWtoWUVnNDBiWjVsX2ZYSzZrczBPU2VsazVIUElYY19SbDhCczI4UU8zMEFBWmZPLUhJbUdaams?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": ""
   }
  },
  "seen": {
@@ -1541,7 +1581,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1797197921.8788347,
+   "at": 1797336572.4867613,
    "rows": []
   }
  }
