@@ -1503,6 +1503,14 @@
    "link": "https://tech.eu/2026/12/15/ionkraft-secures-eur9m-series-a-to-accelerate-the-shift-to-recyclable-packaging/",
    "source": "Tech.eu",
    "amount": "€9M"
+  },
+  "godutch": {
+   "company": "GoDutch",
+   "announced": "2026-12-16",
+   "headline": "Amsterdam’s GoDutch raises over €12 million in Series A, including over €5 million crowdfunded in 24 hours - EU-Startups",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORVc3bXhwbXY4bU05cG1hVlo4MEktdVFiMFNLLWhxUU96QjhRSW05NFpPTFlTeHM2R1U0X2ZVNzdHUEYzaXkzRFZvVUVhaWNfRkg5ZktvdEtkNURyNjV5cW81M1ZwVjRDNW5NUzJJbUR0VmEzRnBTaUh0aXY4TzAxdWgzUktqNm5uWlYtei1jS21hQ3NzelNmVk85YzNwNWR6dmNWUXVyZDdCNUQ5M3lOaWxiNGp2Qm1WVDFwV0dpc2hVVjhFeFdESjFDN19iUlJQN2lVdlVuR20?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "€12million"
   }
  },
  "seen": {
@@ -1613,7 +1621,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1797336572.4867613,
+   "at": 1797441677.7916732,
    "rows": []
   }
  }
