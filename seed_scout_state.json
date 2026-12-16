@@ -1471,6 +1471,38 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUxSSFpGMG9nWHljZ1RUWjNXY1RxaGp5MUNna0pNTkpEMkUzN3lJYld3UHRWUUVyS1dvUnhidXlJUDhXQVowdmJEZGR6eUQxUHhIUXNrX3U5anZHbWtoWUVnNDBiWjVsX2ZYSzZrczBPU2VsazVIUElYY19SbDhCczI4UU8zMEFBWmZPLUhJbUdaams?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": ""
+  },
+  "metari": {
+   "company": "Metari",
+   "announced": "2026-12-15",
+   "headline": "Metari raises $2.1M to recover critical metals from e-waste",
+   "link": "https://tech.eu/2026/12/15/metari-raises-21m-to-recover-critical-metals-from-e-waste/",
+   "source": "Tech.eu",
+   "amount": "$2.1M"
+  },
+  "mentiora": {
+   "company": "Mentiora",
+   "announced": "2026-12-15",
+   "headline": "Mentiora raises €12M to build the customer data layer for enterprise AI",
+   "link": "https://tech.eu/2026/12/15/mentiora-raises-eur12m-to-build-the-customer-data-layer-for-enterprise-ai/",
+   "source": "Tech.eu",
+   "amount": "€12M"
+  },
+  "amorphous": {
+   "company": "Amorphous",
+   "announced": "2026-12-15",
+   "headline": "Amorphous raises $2.3M to analyse hospital patient data using AI",
+   "link": "https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/",
+   "source": "Tech.eu",
+   "amount": "$2.3M"
+  },
+  "ionkraft": {
+   "company": "IonKraft",
+   "announced": "2026-12-15",
+   "headline": "IonKraft secures €9M Series A to accelerate the shift to recyclable packaging",
+   "link": "https://tech.eu/2026/12/15/ionkraft-secures-eur9m-series-a-to-accelerate-the-shift-to-recyclable-packaging/",
+   "source": "Tech.eu",
+   "amount": "€9M"
   }
  },
  "seen": {
