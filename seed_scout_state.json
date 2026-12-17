@@ -1535,6 +1535,70 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3djOWVxM2RBVzlzaHFSaGxSdTBHMmtsSzU2cTdrZHVqMWx3Ni1EaTZ5SUVHU1NTUHBKeHZzLUx3WHNMUkNxSHNWWklpZ05nNDZ4cG56VEJUYTBJdG8tZkctSkt2U1VOVDNTb0V4VFM3bHRIUndtZF9hdVdHb1FXWDUzMjZnbUhBWE9ucS1RNHFIZUdYek92ajJTQnBhTGpxZmVZSV9WWG05OU9nZ2VUUElBMWEyeGZxQUhNM21kTF81Vktv?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": "$12M"
+  },
+  "logic": {
+   "company": "Logic",
+   "announced": "2026-12-17",
+   "headline": "Quantum Logic raises €1.1M to cut the cabling needed to control qubits",
+   "link": "https://tech.eu/2026/12/17/quantum-logic-raises-eur11m-to-cut-the-cabling-needed-to-control-qubits/",
+   "source": "Tech.eu",
+   "amount": "€1.1M"
+  },
+  "memstera": {
+   "company": "MemStera",
+   "announced": "2026-12-16",
+   "headline": "MemStera raises €2.5M to tackle AI’s memory bottleneck with photonic memory",
+   "link": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+   "source": "Tech.eu",
+   "amount": "€2.5M"
+  },
+  "doctario": {
+   "company": "Doctario",
+   "announced": "2026-12-16",
+   "headline": "Doctario lands €915,000 pre-seed to automate private hospital billing",
+   "link": "https://tech.eu/2026/12/16/doctario-lands-eur915000-pre-seed-to-automate-private-hospital-billing/",
+   "source": "Tech.eu",
+   "amount": "€915,000"
+  },
+  "case45": {
+   "company": "Case45",
+   "announced": "2026-12-17",
+   "headline": "Case45 Raises $7.4M Seed to Expand Zero-Shot Oncology AI",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONnN4VGszekxrTFBBVzNtSDhyaUFveHBxRGVZc1BDNWJseGtUNno3YUIxcmJlbHZROWJ2cE5rUmZpaUhGV2lHbEdTTmdFRFNFRVhneUxPanBFMVEyVzJCQk1abXVSQW9ZTjFNV3VmejY5VjV1OUFYS2FjMUNrWW9xZmdoUQ?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$7.4M"
+  },
+  "solid": {
+   "company": "Solid",
+   "announced": "2026-12-17",
+   "headline": "Solid Raises $6M Seed to Expand AI Agents for Business Operations",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0VhNHRTVEFwb0s3UTN4bFVSVnlNVk96aGZtRmNLZ1NJdDE2WW9jckkwSl9oNnA2ZUlfR19lZUFJNnZ1V2xHVngzbF9zYi1aaldReVRjVWlKeXZKbEtveWFOeG5MdG9RS09CNGpZVDJyUEpsaWJhQVZtUzFKVUVyLUxzbFpMTkVEa1dNS1JDVQ?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$6M"
+  },
+  "electrogenos": {
+   "company": "Electrogenos",
+   "announced": "2026-12-08",
+   "headline": "Electrogenos Raises $7.3M Seed to Build an Electrolyser Factory in Abu Dhabi",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNenh5RU1VM0V3dDZBN2w3X1M0SnVKalRBdE4tTkNxRGNPUHhrRVFXSWJrNC1UR3VRXzlBaUVsLWo4WnlaYVlnVjdiSzUzOERDLVlSbFFxaE5ZYkNCWW4tc3duUGxSQWdZM1N0X1lnbXJHTHJueUc4R1JsT1lqYnJ2clZ3STE1QU9tQlFJOEtmRVZLaDlnUGZsUjhCYTRxbTF4UzJOUQ?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$7.3M"
+  },
+  "vertical": {
+   "company": "Vertical",
+   "announced": "2026-12-17",
+   "headline": "Vertical Emerges From Stealth With $15M Seed for an Autonomous Engineer",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTTWRGTmZDMFhkLWs0LWZ0RG96UnVnbzg1VjctMFY1RmJqNE1mNFBEOXdOLXpPTEItSUtadzNzbkNJdjdRZG8zM0l4c09KOS1sZHc0?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$15M"
+  },
+  "black ai": {
+   "company": "Black AI",
+   "announced": "2026-11-25",
+   "headline": "Japan’s Black AI Secures Seed Funding to Develop Full-Stack Humanoid Robots",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPck5DZmFKRUlTTEg4NGR2YzVWYlRoQnY2TnE0ZW9uRmNzblVRYmRvdkdGbWRmc0NON2E5ZnJueUdLRGRta2VkN2c0eTBQaTEzM2VQaU9mdTUweUViMGN2RXVWOWVYMzJUc3hNblotV2Z4YlZwc1F4cGpCX1k2REhnbEY1UW5vaENRTmQxVDBXVXRMZHpsbmNNRG13YnRvbUhZWTNGd1RSbzBudXpZS2R2RnZn?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": ""
   }
  },
  "seen": {
@@ -1645,7 +1709,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1797441677.7916732,
+   "at": 1797537315.1151652,
    "rows": []
   }
  }
