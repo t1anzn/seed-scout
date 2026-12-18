@@ -1599,6 +1599,14 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPck5DZmFKRUlTTEg4NGR2YzVWYlRoQnY2TnE0ZW9uRmNzblVRYmRvdkdGbWRmc0NON2E5ZnJueUdLRGRta2VkN2c0eTBQaTEzM2VQaU9mdTUweUViMGN2RXVWOWVYMzJUc3hNblotV2Z4YlZwc1F4cGpCX1k2REhnbEY1UW5vaENRTmQxVDBXVXRMZHpsbmNNRG13YnRvbUhZWTNGd1RSbzBudXpZS2R2RnZn?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": ""
+  },
+  "refora": {
+   "company": "Refora",
+   "announced": "2026-12-18",
+   "headline": "Sweden's Refora raises pre-seed to track what AI says about brands",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXN5MGpaRG80TXhIN2tOcE5pcllkdEUwOVRnbDBXRXF2LTFtcExGbEctdDI5c0p0eHJTVzY2WTVMNGNVMUl0THp4S3VwbEM4OWFaTEQ0UFdhWmhkV0tZZFJrd1NHbmVnT3ZUOWJMYzNyY2Mxd1AteDlqV1hjYXV2ZzQtSWowQ3lMc2FBSElLS2tqcElPa1RWWk1sMFlyeF9VUVE?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": ""
   }
  },
  "seen": {
@@ -1709,7 +1717,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1797537315.1151652,
+   "at": 1797616381.5825014,
    "rows": []
   }
  }
