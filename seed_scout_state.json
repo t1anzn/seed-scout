@@ -1607,6 +1607,22 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXN5MGpaRG80TXhIN2tOcE5pcllkdEUwOVRnbDBXRXF2LTFtcExGbEctdDI5c0p0eHJTVzY2WTVMNGNVMUl0THp4S3VwbEM4OWFaTEQ0UFdhWmhkV0tZZFJrd1NHbmVnT3ZUOWJMYzNyY2Mxd1AteDlqV1hjYXV2ZzQtSWowQ3lMc2FBSElLS2tqcElPa1RWWk1sMFlyeF9VUVE?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": ""
+  },
+  "sablefell": {
+   "company": "Sablefell",
+   "announced": "2026-12-18",
+   "headline": "Breaking Europe’s dependence on US cybertech: Sablefell secures €6.5 million for sovereign AI defences",
+   "link": "https://www.eu-startups.com/2026/12/breaking-europes-dependence-on-us-cyber-technology-sablefell-secures-e6-5-million-for-sovereign-ai-defences/",
+   "source": "EU-Startups",
+   "amount": "€6.5million"
+  },
+  "yield lab europe": {
+   "company": "Yield Lab Europe",
+   "announced": "2026-12-17",
+   "headline": "Irish investor Yield Lab Europe raises €50 million to back the next generation of AgriFoodTech startups",
+   "link": "https://www.eu-startups.com/2026/12/irish-investor-yield-lab-europe-raises-e50-million-to-back-the-next-generation-of-agrifoodtech-startups/",
+   "source": "EU-Startups",
+   "amount": "€50million"
   }
  },
  "seen": {
