@@ -1631,6 +1631,14 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tQTZpRG1kcnkzZnBKcXBTeVVOc0d0cWM1THFpQUd0bVpvZW1kYnRHTjNKd3pBd2JYQkE1Mk5mcGlua3NlZWtDSlBORzNvU0p4UXY4?oc=5",
    "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
    "amount": "$70M"
+  },
+  "ex-tesla team": {
+   "company": "Ex-Tesla Team",
+   "announced": "2026-12-10",
+   "headline": "Ex-Tesla Team Raises $20M Seed to Build Europe’s Powered Land Platform",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94MUNTM3ZENHVmMXlYZVBfMjB5SUNScUZiNHVjTTVCQjJUYllDVGZwOE9YSEpxRDVNUXZQVkJicEppNFB5RWNEdVc2V1J1OTJEeVY1VjB5QWdWckMxUWZtSUFCcVZRd2p4amNNMEVsMDRMYnNyY1NfTDFQWUJWZw?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$20M"
   }
  },
  "seen": {
@@ -1747,7 +1755,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1797700370.4984343,
+   "at": 1797787804.8009303,
    "rows": []
   }
  }
