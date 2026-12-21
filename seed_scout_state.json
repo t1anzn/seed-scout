@@ -1639,6 +1639,14 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94MUNTM3ZENHVmMXlYZVBfMjB5SUNScUZiNHVjTTVCQjJUYllDVGZwOE9YSEpxRDVNUXZQVkJicEppNFB5RWNEdVc2V1J1OTJEeVY1VjB5QWdWckMxUWZtSUFCcVZRd2p4amNNMEVsMDRMYnNyY1NfTDFQWUJWZw?oc=5",
    "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
    "amount": "$20M"
+  },
+  "desert ant labs": {
+   "company": "Desert Ant Labs",
+   "announced": "2026-12-21",
+   "headline": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+   "link": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+   "source": "EU-Startups",
+   "amount": "€21million"
   }
  },
  "seen": {
@@ -1755,7 +1763,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1797787804.8009303,
+   "at": 1797866793.2753139,
    "rows": []
   }
  }
