@@ -1647,6 +1647,22 @@
    "link": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
    "source": "EU-Startups",
    "amount": "€21million"
+  },
+  "freebuff": {
+   "company": "Freebuff",
+   "announced": "2026-12-21",
+   "headline": "Freebuff raises $15 million to keep its AI tools free, funded by ads: the Series A, user and revenue figures, how the ad model works, and what the money is for",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX1JSVkg2YlcyTG1BVEZJdDhJd1hHTk5ObmJKbDlEUnlkRTZENVhORk9qSFRlNVRVZUxZTkdYamhISGtPLXhseGR0TXAxZG5nR0FMaHI3WG5nLTRkNzlMbkF5Y051VHB6WjJ0X1Rra2RjSl9KemV5VHpPb3YwNXRwaU40eG9NejhSeTdTMEExdEFNVFFNWmEwVWVFTjhQaWd2?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$15million"
+  },
+  "amadeus protocol": {
+   "company": "Amadeus Protocol",
+   "announced": "2026-12-10",
+   "headline": "Amadeus Protocol raises $8M seed for AI agent finance rails",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM0tSNnU0UHRjR2x5M1NDLXVsQ1hzTlJtaUJoQ3lwclBnZ0wyQjdDaGZ2aXhGZTJxcmVPckhrRzFVeTJqejdiMkcwMzZiRXM2RmltNnBKYmZza0VMUE1UdkpOSFNfQ1UxREs0Wl9XVkZaWEdkcEJxRXV0djBhaHBtV25JTndFMWVTWlhlblN6UU5DVGVrUXg0?oc=5",
+   "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
+   "amount": "$8M"
   }
  },
  "seen": {
