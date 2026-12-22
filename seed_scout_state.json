@@ -1671,6 +1671,38 @@
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQUREa051TTZMLWxfSDU1ZDZ2bEl0eE9Ya0dIU2t6VWJUQ0VPSElaN3U4eFhHT3BHZ3BWTk1zMkdlbnFCUjZkTHpYMnhwWHJKZ291aEJfTDVGSDVRbGthdWxKTk1wbFRXM2pIREkyb2VEc0ROMjhsSXBsb3Z6TjgtZ2lwa29LVzJXY0tkMm82YjVZRjliNFlSV1pzSTlLR3ZsdEhKN2hVNWNDM2lNZzVzVENBTTJaR3p1NGRPWmJTbVc4R0xjYy1kTEZzb1VOLTMyMXNUVm9BX0c5dXM?oc=5",
    "source": "Google News: \"seed\" OR \"Series A\" AI startup Amsterdam OR Netherlands raises when:30d",
    "amount": "$35Million"
+  },
+  "petrichor": {
+   "company": "Petrichor",
+   "announced": "2026-12-22",
+   "headline": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+   "link": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+   "source": "EU-Startups",
+   "amount": "€2.6million"
+  },
+  "rings-inspired earendil": {
+   "company": "Rings-inspired Earendil",
+   "announced": "2026-12-22",
+   "headline": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+   "link": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+   "source": "EU-Startups",
+   "amount": "€23million"
+  },
+  "oasys now": {
+   "company": "OASYS NOW",
+   "announced": "2026-12-22",
+   "headline": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+   "link": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+   "source": "EU-Startups",
+   "amount": "€3million"
+  },
+  "clean slate": {
+   "company": "Clean Slate",
+   "announced": "2026-12-16",
+   "headline": "Clean Slate raises $5.97M Series A as UK funds home-detox trial",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0lHTk9jeWxYTUJwa2pyLXFXYUVnMXE2d1h3ckdXbG8xbmpHVTMwcV9mcEVDRUpIUkJLdktfczZkdGk4NDlwM0twZHFSeFBWRDllMkowUEo1QlFHdHdGU0FtbU9XdUl6dEZJakVnN29iM1lXTHE1UlJFLUxoOUJzN1ZTZ29peDJPSEFMYTZoaElWbVRkWElfTm5nY3E?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": "$5.97M"
   }
  },
  "seen": {
@@ -1727,7 +1759,8 @@
   "dataiku|associategenaiengineer": "2026-12-13",
   "efinancialcareers|aiengineerhedgefundhuxley": "2026-12-19",
   "sharkninjaoperatingllc|aisharksappliedaianalyticsearlycareers": "2026-12-19",
-  "efinancialcareers|productengineeraifirstforwarddeployedavpciti": "2026-12-19"
+  "efinancialcareers|productengineeraifirstforwarddeployedavpciti": "2026-12-19",
+  "spartaglobal|junioraiengineer8thfeb": "2026-12-22"
  },
  "notified": [
   "433|jraiengineer",
@@ -1780,6 +1813,7 @@
   "prosus|juniordataaiengineerfinance",
   "rewire|juniordatascientist",
   "sharkninjaoperatingllc|aisharksappliedaianalyticsearlycareers",
+  "spartaglobal|junioraiengineer8thfeb",
   "thgingenuity|graduatejuniordatascientist",
   "wehrtyou|researchengineer",
   "wheely|associatedatascientistoperationsresearch",
@@ -1787,7 +1821,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1797866793.2753139,
+   "at": 1797958527.1231015,
    "rows": []
   }
  }
