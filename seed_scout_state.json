@@ -1735,6 +1735,14 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTdLQ0JJS0hyQjNWUGVTTmJ0dU1OT0hoSmNNY0pHRy1GN3VSd2FrN3JuUGhBeVBDY0k5aGpoajMydURMYzE5czJnSlBhWF8zS3dRQmhnYjZoS24xWjBOa1QtU0RjMVdYNFhCaU1Wbk51ckxodWRacURYNXdyaVNrclNSaVhkZ1hoa3U3Tl9JOW5McmVxVHZmNkc0eDByTmgtWVhzRndKN2M1ekZjRFE?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": "$1.5M"
+  },
+  "newtype industries": {
+   "company": "Newtype Industries",
+   "announced": "2026-12-24",
+   "headline": "“Defense AI” Newtype Industries Raises Pre-Series A Funding... Speeds Up Expansion into the U.S. and Europe",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDTV9ZYVZzWWREa1Vwc012LWlmSW1OX1NTdnd6Vlk4U3hVcXZlWGd0cE40UHNRWTRCUEJzcFdwY3g0X0I1Sm1scnpoTQ?oc=5",
+   "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
+   "amount": ""
   }
  },
  "seen": {
@@ -1794,7 +1802,8 @@
   "efinancialcareers|productengineeraifirstforwarddeployedavpciti": "2026-12-19",
   "spartaglobal|junioraiengineer8thfeb": "2026-12-22",
   "yellowtailconclusion|juniormedioraiengineer": "2026-12-23",
-  "yellowtailconclusion|juniorforwarddeployedengineerai": "2026-12-23"
+  "yellowtailconclusion|juniorforwarddeployedengineerai": "2026-12-23",
+  "efinancialcareers|forwarddeployedengineerratestradingofficerciti": "2026-12-24"
  },
  "notified": [
   "433|jraiengineer",
@@ -1813,6 +1822,7 @@
   "efinancialcareers|aiengineervicepresidentciti",
   "efinancialcareers|appliedaiengineerequitiesdesksselbyjennings",
   "efinancialcareers|forwarddeployedengineeravpciti",
+  "efinancialcareers|forwarddeployedengineerratestradingofficerciti",
   "efinancialcareers|juniorgolangengineergenerativeaiplatformsciti",
   "efinancialcareers|juniorsoftwareengineergenerativeaiplatformsciti",
   "efinancialcareers|machinelearningquantresearcher",
@@ -1857,7 +1867,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1798034193.3470712,
+   "at": 1798108206.4882524,
    "rows": []
   }
  }
