@@ -1743,6 +1743,14 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDTV9ZYVZzWWREa1Vwc012LWlmSW1OX1NTdnd6Vlk4U3hVcXZlWGd0cE40UHNRWTRCUEJzcFdwY3g0X0I1Sm1scnpoTQ?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": ""
+  },
+  "furrmate": {
+   "company": "FURRMATE",
+   "announced": "2026-12-17",
+   "headline": "Plant-based dog food maker FURRMATE raises $108K pre-seed",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU1JVYXBfT1M4MWtVeFh1bjQyU3pFa0dyWFNDcFpCLXVCcDhIRENJLWVMRi15cU5KLXZwdGRvZTFaSEdiT1ZJYlAyY1FkNm5OWWV2MmRIdVBNclAzOXdHbFQ3NmlZUFRaUUZHQUNXc1FpN01fZ2I1YzRjb1Z2ZXNkeWNZVDVYbjF6Mnpac1VZcElIbFZt?oc=5",
+   "source": "Google News: \"seed round\" AI startup London OR UK raises when:14d",
+   "amount": "$108K"
   }
  },
  "seen": {
@@ -1869,7 +1877,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1798108206.4882524,
+   "at": 1798195144.7086275,
    "rows": []
   }
  }
