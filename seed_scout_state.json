@@ -1807,6 +1807,14 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEJONGdhel9SUzYxdU5EMURHcXB4OE8wdG9uSmhmem5hbUdCTkw4cWJZdk1WM0lOd1JjYnUyenEtZjJ4NzZNNmZwTXpNR1djalhvWWU1aFZoUjhnMUhDeEFndjkwTm5UVTZTcnJOMmZITDZMWnVkSFZCNklqWnNuMnowOHdyRWk1WHowdUVwSWhZMXAyYTNrQzE5Vjc1dm5BXzRiZTcxN3BwQmVIRnlmcjlwSUc1aWU3ZjZjb1gwY1Y?oc=5",
    "source": "Google News: \"Series A\" AI startup London OR UK raises when:14d",
    "amount": "$840Million"
+  },
+  "ray systems": {
+   "company": "Ray Systems",
+   "announced": "2026-12-29",
+   "headline": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
+   "link": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+   "source": "EU-Startups",
+   "amount": "€299.4k"
   }
  },
  "seen": {
@@ -1935,7 +1943,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1798457829.7501621,
+   "at": 1798565215.0109544,
    "rows": []
   }
  }
