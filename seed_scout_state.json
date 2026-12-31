@@ -1815,6 +1815,14 @@
    "link": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
    "source": "EU-Startups",
    "amount": "€299.4k"
+  },
+  "vocals": {
+   "company": "Vocals",
+   "announced": "2026-12-31",
+   "headline": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+   "link": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+   "source": "EU-Startups",
+   "amount": "€1.3million"
   }
  },
  "seen": {
@@ -1943,7 +1951,7 @@
  ],
  "cache": {
   "yc": {
-   "at": 1798650676.635495,
+   "at": 1798728668.4301705,
    "rows": []
   }
  }
